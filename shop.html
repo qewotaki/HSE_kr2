@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Магазин — ФОРМА</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/shop.js" defer>
+</script>
+</head>
+<body id="top">
+<div class="container">
+    <header class="site-header rounded">
+        <h1>УЧЕБНЫЙ САЙТ</h1>
+        <p>О дизайне и товарах для рисования</p>
+    </header>
+    <!-- Одинаковое меню на всех страницах. Текущая страница выделена. -->
+    <nav class="main-nav" aria-label="Главная навигация">
+        <ul class="nav nav-tabs">
+                <li class="nav-item">
+<a class="nav-link" href="./index.html">Главная</a>
+</li>
+                <li class="nav-item">
+<a class="nav-link" href="./form.html">Форма</a>
+</li>
+                <li class="nav-item">
+<a class="nav-link active" href="./shop.html" aria-current="page">Магазин</a>
+</li>
+                <li class="nav-item">
+<a class="nav-link" href="./program.html">Я и моя образовательная программа</a>
+</li>
+        </ul>
+    </nav>
+    <main class="site-content rounded border">
+        <h2>Магазин</h2>
+        <p>Товары для рисования, записей и учебных работ.</p>
+        <nav class="page-nav" aria-label="Разделы страницы">
+    <a href="#catalog">Каталог</a>
+    <a href="#how-to-order">Как заказать</a>
+    <a href="#top">К началу</a>
+</nav>
+        <section id="catalog">
+            <h3>Каталог товаров</h3>
+            <p class="note">Ассортимент и цены придуманы для учебного проекта.</p>
+            <!-- Восемь карточек добавляются из data/shop.json. -->
+            <!-- parent — общий блок; child — карточки внутри него. -->
+            <div class="parent" id="product-list">
+<p>Загрузка товаров…</p>
+</div>
+            <noscript>
+<p>Для загрузки каталога включите JavaScript.</p>
+</noscript>
+        </section>
+        <section id="how-to-order">
+            <h3>Как заказать</h3>
+            <ol>
+<li>Выберите товар и нажмите «Выбрать».</li>
+<li>На странице формы укажите количество и способ получения.</li>
+<li>Нажмите «Отправить заявку», чтобы проверить передачу данных.</li>
+</ol>
+    </main>
+    <footer class="site-footer">
+        <p>Учебный сайт, 2026</p>
+        <a href="#top">К началу страницы</a>
+    </footer>
+</div>
+</body>
+</html>

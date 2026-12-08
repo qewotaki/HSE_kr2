@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная — ФОРМА</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body id="top">
+<div class="container">
+    <header class="site-header rounded">
+        <h1>УЧЕБНЫЙ САЙТ</h1>
+        <p>О дизайне и товарах для рисования</p>
+    </header>
+    <!-- Одинаковое меню на всех страницах. Текущая страница выделена. -->
+    <nav class="main-nav" aria-label="Главная навигация">
+        <ul class="nav nav-tabs">
+                <li class="nav-item">
+<a class="nav-link active" href="./index.html" aria-current="page">Главная</a>
+</li>
+                <li class="nav-item">
+<a class="nav-link" href="./form.html">Форма</a>
+</li>
+                <li class="nav-item">
+<a class="nav-link" href="./shop.html">Магазин</a>
+</li>
+                <li class="nav-item">
+<a class="nav-link" href="./program.html">Я и моя образовательная программа</a>
+</li>
+        </ul>
+    </nav>
+    <main class="site-content rounded border">
+        <h2>Главная</h2>
+        <p>Про графический дизайн: определение, тематические товары, об авторе и месте обучения.</p>
+        <nav class="page-nav" aria-label="Разделы страницы">
+    <a href="#design">О дизайне</a>
+    <a href="#materials">Творческие материалы</a>
+    <a href="#site">Разделы сайта</a>
+    <a href="#top">К началу</a>
+</nav>
+        <section id="design">
+            <h3>Что такое графический дизайн</h3>
+            <p>Графический дизайн представляет собой средство визуальной коммуникации, 
+            а именно выражение идей и смыслов через статические изображения и анимацию, 
+            формы и линии, размер и пространство, цвет и текстуру, шрифты, которые складываются в целые образы. 
+            Это направление дизайна находится на стыке изобразительного искусства, психологии, маркетинга.</p>
+        </section>
+        <section id="materials">
+            <h3>Что нужно для работы</h3>
+            <p>Создание первого проекта начинается со скетча. Небольшие наброски зададут траекторию развития идеи.</p>
+            <ul>
+                <li>Для первых идей подойдут скетчбук и простой карандаш</li>
+                <li>Линеры нужны для тонких линий</li>
+                <li>Из цветной бумаги можно сделать коллаж</li>
+            </ul>
+            <a class="btn btn-primary" href="./shop.html">Посмотреть магазин</a>
+        </section>
+        <section id="site">
+            <h3>Что есть на сайте</h3>
+            <!-- parent — общий блок; child — карточки внутри него. -->
+            <div class="parent">
+                <div class="child">
+<div class="card h-100">
+<div class="card-body">
+<h4>Магазин</h4>
+<p>Товары для создания первых дизайн-проектов: блокноты, карандаши, цветная бумага</p>
+<a href="./shop.html">Перейти в каталог</a>
+</div>
+</div>
+</div>
+                <div class="child">
+<div class="card h-100">
+<div class="card-body">
+<h4>Форма</h4>
+<p>Для заявки на покупку выбранного товара. Следите за заполнением данных</p>
+<a href="./form.html">Открыть форму</a>
+</div>
+</div>
+</div>
+                <div class="child">
+<div class="card h-100">
+<div class="card-body">
+<h4>Об авторе</h4>
+<p>Информация об авторе сайта (студенте) и образовательной программе</p>
+<a href="./program.html">Посмотреть информацию</a>
+</div>
+</div>
+</div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Учебный сайт, 2026</p>
+        <a href="#top">К началу страницы</a>
+    </footer>
+</div>
+</body>
+</html>
