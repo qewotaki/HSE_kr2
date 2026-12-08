@@ -1,4 +1,3 @@
-// Загружаем список товаров из файла.
 fetch("./data/shop.json")
     .then(response => response.json())
     .then(products => {
