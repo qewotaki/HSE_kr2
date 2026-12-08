@@ -1,0 +1,52 @@
+{
+  "student": {
+    "name": "Снегур Екатерина Александровна",
+    "email": "easnegur@edu.hse.ru",
+    "photo": "./images/student.webp",
+    "photoAlt": "Фотография студента — Снегур Екатерина Александровна",
+    "description": "Учусь в Школе дизайна НИУ ВШЭ. Мне интересно заниматься брендингом, изучать новое.",
+    "isDemo": true,
+    "works": [
+      {
+        "title": "Контрольная работа 1",
+        "url": "https://github.com/qewotaki/HSE_kr1.git"
+      },
+      {
+        "title": "Контрольная работа 2",
+        "url": "https://example.com/control-2"
+      }
+    ]
+  },
+  "program": {
+    "name": "Коммуникационный дизайн",
+    "degree": "Бакалавриат · 4 года · Москва",
+    "school": "Школа дизайна НИУ ВШЭ",
+    "url": "https://design.hse.ru/ba/design/communication",
+    "description": "На программе учатся делать плакаты, книги, упаковку и сайты. Студенты изучают шрифты, цвет и композицию. Во время учебы они выполняют свои дизайн-проекты.",
+    "skills": [
+      "Логотипы и фирменный стиль",
+      "Шрифты и верстка",
+      "Дизайн упаковки",
+      "Видео и анимация"
+    ]
+  },
+  "people": [
+    {
+      "role": "Академический руководитель программы",
+      "name": "Кузнецова Александра Владимировна",
+      "email": "a.kuznetsova@hse.ru",
+      "photo": "./images/kuznetsova.jpg",
+      "url": "https://www.hse.ru/staff/kuznetsova",
+      "source": "https://design.hse.ru/info/management"
+    },
+    {
+      "role": "Менеджер образовательной программы",
+      "name": "Матвиенко Бамба Владимировна",
+      "email": "bmatvienko@hse.ru",
+      "photo": "./images/matvienko.jpg",
+      "url": "https://www.hse.ru/org/persons/14279095",
+      "source": "https://design.hse.ru/edu/office"
+    }
+  ],
+  "verifiedOn": "2026-12-02"
+}
