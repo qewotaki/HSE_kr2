@@ -1,4 +1,3 @@
-// Читаем сведения о студенте, программе и сотрудниках из файла.
 fetch("./data/program.json")
     .then(response => response.json())
     .then(data => {
@@ -21,8 +20,6 @@ fetch("./data/program.json")
         document.querySelector("#program-skills").textContent = "Что изучают: " + program.skills.join(", ") + ".";
         document.querySelector("#program-link").href = program.url;
 
-        // #people-list — parent, каждый div.child — карточка сотрудника.
-        // map создает карточки, join соединяет их.
         document.querySelector("#people-list").innerHTML = data.people.map(person => `
             <div class="child">
                 <article class="card person-card">
